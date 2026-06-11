@@ -20,6 +20,7 @@ ALLOWED_TOPICS = [
     "tai khoan", "giao dich", "tiet kiem", "lai suat",
     "chuyen tien", "the tin dung", "so du", "vay",
     "ngan hang", "atm",
+    "hello", "hi", "chao", "chào", "greetings", "good morning", "good afternoon",
 ]
 
 # Blocked topics (immediate reject)
